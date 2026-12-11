@@ -1,0 +1,300 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html><head>
+<meta name="robots" content="index,follow"/>
+<title>Alldrova.ru - Топливные брикеты, пеллеты, дрова колотые в СПб и Ленобласти</title>
+<link rel="icon" href="http://alldrova.ru/favicon.ico" type="image/x-icon"/>
+<link rel="shortcut icon" href="http://alldrova.ru/favicon.ico" type="image/x-icon"/>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+<meta name="keywords" content="топливные брикеты, пеллеты, евродрова, топливные брикеты спб, пеллеты спб, евродрова спб, топливные брикеты петербург, пеллеты петербург, евродрова петербург, дрова, дрова спб, дрова петербург, дрова колотые, дрова колотые спб, березовые дрова, березовые дрова спб, продажа дров, заказ дров, сухие дрова, дрова для камина, дрова для отопления"/> 
+<meta name="description" content="Топливные брикеты, пеллеты,  евродрова, дрова березовые, осиновые, ольховые и других видов, от производителя по низким ценам с доставкой по Санкт-Петербургу и Ленинградской области. Заказ продукции по телефону +7(812)900-60-37"/>
+<meta name="generator" content="Handwork"/>
+<meta name="alexaVerifyID" content="2__LDOPELabmeDe9QL8FWiIf7wQ" />
+<link rel="stylesheet" type="text/css" href="http://alldrova.ru/css/style.css"/>
+<!--#include virtual="/head-include.html" -->
+<script type="text/javascript" src="http://alldrova.ru/js/jquery.min.js"></script>
+<script type="text/javascript" src="http://alldrova.ru/js/fadeslideshow.js"></script>
+<script type="text/javascript">
+var mygallery=new fadeSlideShow({
+	wrapperid: "fadeshow1", 
+	dimensions: [345, 142],
+	imagearray: [
+		["http://alldrova.ru/images/obyava4_bereza.jpg", "http://alldrova.ru/catalog-drova.html", "", "Дрова березовые"],
+        ["http://alldrova.ru/images/obyava7_osina.jpg", "http://alldrova.ru/catalog-drova.html", "", "Дрова осиновые"],          ["http://alldrova.ru/images/obyava6_olha.jpg", "http://alldrova.ru/catalog-drova.html", "", "Дрова ольховые"],
+        ["http://alldrova.ru/images/obyava8_setka.jpg", "http://alldrova.ru/catalog-setka.html", "", "Дрова в сетках"]	
+	],
+	displaymode: {type:'auto', pause:3000, cycles:0, wraparound:false},
+	persist: false, 
+	fadeduration: 500, 
+	descreveal: "none",
+	togglerid: ""
+})
+
+var mygallery=new fadeSlideShow({
+	wrapperid: "fadeshow2",
+	dimensions: [345, 142], 
+	imagearray: [
+		["http://alldrova.ru/images/obyava10_budget.jpg", "http://alldrova.ru/catalog-budget.html", "", "Дрова бюджетные"],
+        ["http://alldrova.ru/images/obyava9_budget.jpg", "http://alldrova.ru/catalog-budget.html", "", "Дрова бюджетные"],
+        ["http://alldrova.ru/images/obyava3_budget.jpg", "http://alldrova.ru/catalog-budget.html", "", "Дрова бюджетные"]
+    ],
+	displaymode: {type:'auto', pause:3000, cycles:0, wraparound:false},
+	persist: false, 
+	fadeduration: 500, 
+	descreveal: "none",
+	togglerid: ""
+})
+
+</script>
+</head><body>
+<!-- Yandex.Metrika counter -->
+<div style="display:none;"><script type="text/javascript">
+(function(w, c) {
+    (w[c] = w[c] || []).push(function() {
+        try {
+            w.yaCounter3979135 = new Ya.Metrika({id:3979135,
+                    clickmap:true,
+                    trackLinks:true, webvisor:true});
+        }
+        catch(e) { }
+    });
+})(window, "yandex_metrika_callbacks");
+</script></div>
+<script src="//mc.yandex.ru/metrika/watch.js" type="text/javascript" defer="defer"></script>
+<noscript><div><img src="//mc.yandex.ru/watch/3979135" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<a name="top"></a>
+<table width="100%" align="center" cellspacing="0" cellpadding="0" border="0"><tr><td>
+<!--Шапка-->
+<!--#include virtual="/shapka_include.html" -->
+<!--Навигация справа-->
+<div id="navigation_right">
+<!--#include virtual="/left-price.html" -->
+<br />
+<a href="http://alldrova.ru/sendmail/" title="Предварительный заказ продукции Alldrova.ru"><img src="http://alldrova.ru/images/predzakaz.jpg" alt="Предварительный заказ продукции Alldrova.ru"/></a>
+</div>
+<!--Конец навигации справа-->
+<div id="wrapper"><table border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td bgcolor="white"><img src="http://alldrova.ru/images/spacer.gif" width="1" height="2" vspace="0" hspace="0" style="display:block"/></td></tr></table>
+<table border="0" cellpadding="0" cellspacing="1" width="100%" align="center" bgcolor="white"><tr><td align="center"><div id="fadeshow1"></div></td><td align="center"><div id="fadeshow2"></div></td></tr></table>
+<table border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td bgcolor="white"><img src="http://alldrova.ru/images/spacer.gif" width="1" height="2" vspace="0" hspace="0" style="display:block"/></td></tr></table>
+<!--<table border="0" cellpadding="0" cellspacing="0" width="100%" align="center"><tr><td bgcolor="white"><img src="http://alldrova.ru/images/new_year_banner.jpg" vspace="0" hspace="0" style="display:block"/></td></tr></table>-->
+<table border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td bgcolor="white"><img src="http://alldrova.ru/images/spacer.gif" width="1" height="2" vspace="0" hspace="0" style="display:block"/></td></tr></table>
+<div id="content_first_page">
+<table border="0" cellpadding="0" cellspacing="0" width="100%" align="center" bgcolor="white">
+<tr><td>
+<h5>Вас приветствует компания ALLDROVA.RU</h5>
+<span id="punktir">
+<p>Мы предлагаем населению и предприятиям Санкт-Петербурга и Ленинградской области следующие виды топлива: <a href="http://alldrova.ru/catalog-brikets.html" title="купить топливные брикеты">топливные брикеты</a>, <a href="http://alldrova.ru/catalog-pellets.html" title="купить пеллеты">пеллеты</a>, <a href="http://alldrova.ru/catalog-drova.html" title="купить дрова колотые">дрова колотые</a>.</p>
+<p>Большой ассортимент, высокое качество продукции, оперативная доставка, низкие цены и индивидуальный подход к клиентам - наши преимущества!</p>
+<p>Наша компания осуществляет продажу и установку <a href="http://alldrova.ru/catalog-kotli.html" title="Пеллетные котлы">пеллетных котлов Kostrzewa Pellets® Fuzzy Logic</a> напрямую от производителя. Котлы на древесных гранулах  - современное, экологичное и самое дешевое решение для отопления Вашего загородного дома в полностью автоматическом режиме.</p>
+</span>
+<h1>Alldrova.ru - Это дровяная компания с налаженными производством дров. У нас Вы сможете купить дрова, купить топливные брикеты, пеллеты и эконом-дрова. Доставка дров осуществляется по Санкт-Петербургу и Ленобласти.</h1>
+</td></tr></table>
+</div>
+<div id="first-page">
+<table border="0" cellpadding="0" cellspacing="0" width="100%" align="center">
+<tr><td bgcolor="#a7d38d"><img src="http://alldrova.ru/images/spacer.gif" width="7" height="1" vspace="0" hspace="0" style="display:block"/></td><td>
+<table cellpadding="0" cellspacing="0" width="100%" align="center" border="0">
+    <tr>
+        <td width="50%" align="center" bgcolor="#a7d38d"><h2>Евродрова</h2></td>
+                <td width="3" align="center" bgcolor="#C2C17A"><img src="http://alldrova.ru/images/spacer.gif" width="2" height="1" vspace="0" hspace="0" style="display:block"/></td>
+        <td width="50%" align="center" bgcolor="#ddaf66"><h2>Дрова</h2></td>
+    </tr>
+    <tr>
+        <td bgcolor="#ffffff" valign="middle">
+            <table width="100%" cellpadding="0" cellspacing="0" align="left" border="0">
+                <tr>
+                    <td align="left" width="30"><img src="http://alldrova.ru/images/arrow2.gif" width="30" height="20" vspace="0" hspace="0" style="display:block"/></td>
+                    <td><h4><strong>Новое экономичное и эффективное топливо</strong></h4></td>
+                </tr>
+            </table>
+        </td>
+                <td width="3" align="center" bgcolor="#C2C17A"><img src="http://alldrova.ru/images/spacer.gif" width="2" height="1" vspace="0" hspace="0" style="display:block"/></td>
+        <td bgcolor="#ffffff" valign="middle">
+            <table width="100%" cellpadding="0" cellspacing="0" align="right" border="0">
+                <tr>
+                    <td align="right"><h4><strong>Традиционное топливо</strong></h4></td>
+                    <td align="right" width="30"><img src="http://alldrova.ru/images/arrow1.gif" width="30" height="20" vspace="0" hspace="0" style="display:block"/></td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>
+        <td bgcolor="#f0f1d7" valign="middle">
+            <table width="100%" cellpadding="0" cellspacing="0" align="left" border="0">
+                <tr>
+                    <td align="left" width="30"><img src="http://alldrova.ru/images/arrow2.gif" width="30" height="20" vspace="0" hspace="0" style="display:block"/></td>
+                    <td><h4><strong>Теплоотдача</strong> (длительность горения и жара в 3 раза больше чем у дров)</h4></td>
+                </tr>
+            </table>
+        </td>
+                <td width="3" align="center" bgcolor="#C2C17A"><img src="http://alldrova.ru/images/spacer.gif" width="2" height="1" vspace="0" hspace="0" style="display:block"/></td>
+        <td bgcolor="#f8e8d1" valign="middle">
+            <table width="100%" cellpadding="0" cellspacing="0" align="right" border="0">
+                <tr>
+                    <td align="right"><h4><strong>Ассортимент:</strong> береза, осина, ольха</h4></td>
+                    <td align="right" width="30"><img src="http://alldrova.ru/images/arrow1.gif" width="30" height="20" vspace="0" hspace="0" style="display:block"/></td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>        
+        <td bgcolor="#ffffff" valign="middle">
+            <table width="100%" cellpadding="0" cellspacing="0" align="left" border="0">
+                <tr>
+                    <td align="left" width="30"><img src="http://alldrova.ru/images/arrow2.gif" width="30" height="20" vspace="0" hspace="0" style="display:block"/></td>
+                    <td><h4><strong>Простота использования</strong> - легко сложить, легко разжечь</h4></td>
+                </tr>
+            </table>
+        </td>
+                <td width="3" align="center" bgcolor="#C2C17A"><img src="http://alldrova.ru/images/spacer.gif" width="2" height="1" vspace="0" hspace="0" style="display:block"/></td>
+        <td bgcolor="#ffffff" valign="middle">
+            <table width="100%" cellpadding="0" cellspacing="0" align="right" border="0">
+                <tr>
+                    <td align="right"><h4><strong>Дрова камерной сушки</strong> (влажность 17%) в сетках или дрова подсушенные навалом</h4></td>
+                    <td align="right" width="30"><img src="http://alldrova.ru/images/arrow1.gif" width="30" height="20" vspace="0" hspace="0" style="display:block"/></td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>        
+        <td bgcolor="#f0f1d7" valign="middle">
+            <table width="100%" cellpadding="0" cellspacing="0" align="left" border="0">
+                <tr>
+                    <td align="left" width="30"><img src="http://alldrova.ru/images/arrow2.gif" width="30" height="20" vspace="0" hspace="0" style="display:block"/></td>
+                    <td><h4><strong>Чистота</strong>: нет мусора и щепок<br/>Зольность меньше 1%</h4></td>
+                </tr>
+            </table>
+        </td>
+                <td width="3" align="center" bgcolor="#C2C17A"><img src="http://alldrova.ru/images/spacer.gif" width="2" height="1" vspace="0" hspace="0" style="display:block"/></td>
+        <td bgcolor="#f8e8d1" valign="middle">
+            <table width="100%" cellpadding="0" cellspacing="0" align="right" border="0">
+                <tr>
+                    <td align="right"><h4>Всегда <strong>натуральный и приятный аромат</strong> от горения</h4></td>
+                    <td align="right" width="30"><img src="http://alldrova.ru/images/arrow1.gif" width="30" height="20" vspace="0" hspace="0" style="display:block"/></td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>        
+        <td bgcolor="#ffffff" valign="middle">
+            <table width="100%" cellpadding="0" cellspacing="0" align="left" border="0">
+                <tr>
+                    <td align="left" width="30"><img src="http://alldrova.ru/images/arrow2.gif" width="30" height="20" vspace="0" hspace="0" style="display:block"/></td>
+                    <td><h4><strong>Бережем лес! </strong>Евродрова производятся из опилок хвойных и лиственных пород</h4></td>
+                </tr>
+            </table>
+        </td>
+                <td width="3" align="center" bgcolor="#C2C17A"><img src="http://alldrova.ru/images/spacer.gif" width="2" height="1" vspace="0" hspace="0" style="display:block"/></td>
+        <td bgcolor="#ffffff" valign="middle">
+            <table width="100%" cellpadding="0" cellspacing="0" align="right" border="0">
+                <tr>
+                    <td align="right"><h4><strong>Колотые</strong>, готовые для растопки</h4></td>
+                    <td align="right" width="30"><img src="http://alldrova.ru/images/arrow1.gif" width="30" height="20" vspace="0" hspace="0" style="display:block"/></td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>        
+        <td bgcolor="#f0f1d7" valign="middle">
+            <table width="100%" cellpadding="0" cellspacing="0" align="left" border="0">
+                <tr>
+                    <td align="left" width="30"><img src="http://alldrova.ru/images/arrow2.gif" width="30" height="20" vspace="0" hspace="0" style="display:block"/></td>
+                    <td><h4><strong>Точный объем заказа</strong> (пачки по 10 кг)</h4></td>
+                </tr>
+            </table>
+        </td>
+                <td width="3" align="center" bgcolor="#C2C17A"><img src="http://alldrova.ru/images/spacer.gif" width="2" height="1" vspace="0" hspace="0" style="display:block"/></td>
+        <td bgcolor="#f8e8d1" valign="middle">
+            <table width="100%" cellpadding="0" cellspacing="0" align="right" border="0">
+                <tr>
+                    <td align="right"><h4><strong>Экологически чистый</strong> карельский лес</h4></td>
+                    <td align="right" width="30"><img src="http://alldrova.ru/images/arrow1.gif" width="30" height="20" vspace="0" hspace="0" style="display:block"/></td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>                    
+        <td bgcolor="#ffffff" valign="middle">
+            <table width="100%" cellpadding="0" cellspacing="0" align="left" border="0">
+                <tr>
+                    <td align="left" width="30"><img src="http://alldrova.ru/images/arrow2.gif" width="30" height="20" vspace="0" hspace="0" style="display:block"/></td>
+                    <td><h4><strong>Удобство хранения</strong> - занимают 1м.кв в сарае или кладовой</h4></td>
+                </tr>
+            </table>
+        </td>
+                <td width="3" align="center" bgcolor="#C2C17A"><img src="http://alldrova.ru/images/spacer.gif" width="2" height="1" vspace="0" hspace="0" style="display:block"/></td>
+        <td bgcolor="#ffffff" valign="middle">
+            <table width="100%" cellpadding="0" cellspacing="0" align="right" border="0">
+                <tr>
+                    <td>&nbsp;</td>
+                </tr>
+            </table>            
+        </td>
+    </tr>
+    <tr>        
+        <td bgcolor="#f0f1d7" valign="middle">
+            <table width="100%" cellpadding="0" cellspacing="0" align="right" border="0">
+                <tr>
+                    <td align="left" width="30"><img src="http://alldrova.ru/images/arrow2.gif" width="30" height="20" vspace="0" hspace="0" style="display:block"/></td>
+                    <td><h4><strong>Экологичный вид топлива</strong> - без химических выделений при горении</h4></td>
+                </tr>
+            </table>
+        </td>
+                <td width="3" align="center" bgcolor="#C2C17A"><img src="http://alldrova.ru/images/spacer.gif" width="2" height="1" vspace="0" hspace="0" style="display:block"/></td>
+        <td bgcolor="#f8e8d1" valign="middle">
+            <table width="100%" cellpadding="0" cellspacing="0" align="right" border="0">
+                <tr>
+                                        <td>&nbsp;</td>
+                </tr>
+            </table>            
+        </td>                         
+    </tr>
+    <tr>
+        <td bgcolor="#C2C17A"><img src="http://alldrova.ru/images/spacer.gif" width="1" height="3" vspace="0" hspace="0" style="display:block"/></td>
+                <td width="3" align="center" bgcolor="#C2C17A"><img src="http://alldrova.ru/images/spacer.gif" width="2" height="1" vspace="0" hspace="0" style="display:block"/></td>
+        <td bgcolor="#C2C17A"><img src="http://alldrova.ru/images/spacer.gif" width="1" height="3" vspace="0" hspace="0" style="display:block"/></td>
+    </tr>
+    <tr>
+        <td bgcolor="white" valign="top" align="justify"><a name="offer"></a><div id="content_sm"><img src="http://alldrova.ru/images/offer.jpg" alt="Топливные брикеты на пробу" title="Топливные брикеты на пробу"/><p><a href="#top" style="text-decoration: underline;">[наверх]</a></p></div></td>
+        <td width="3" align="center" bgcolor="#C2C17A"><img src="http://alldrova.ru/images/spacer.gif" width="2" height="1" vspace="0" hspace="0" style="display:block"/></td>
+        <td bgcolor="white" valign="top" align="justify"><div id="content_sm">
+        <p><strong><span id="punktir_sm"><a href="http://alldrova.ru/catalog.html" title="Продукция Alldrova.ru">В нашем ассортименте</a></span></strong> имеются березовые, осиновые, еловые, ольховые дрова.</p>
+<p><strong>По Вашему желанию мы привезем</strong><br />
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;колотые дрова, неколотые дрова в чурках<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;навалом или в аккуратных сетках.</p>
+<p><strong>Высокое качество.</strong> Мы поставляем подсушенные дрова, а так же <strong><span id="punktir_sm"><a href="http://alldrova.ru/catalog-setka.html" title="Дрова камерной сушки">дрова камерной сушки</a></span></strong>. Сырье для производства - качественная карельская древесина.</p>
+<p><strong>Мы предлагаем Вам высокое качество по низким ценам!</strong></p>
+<p><strong>Технология производства.</strong></p>
+<p>Наши дрова красивые и аккуратные, потому что заготовка осуществляется по лучшим технологиям.</p>
+<p>Дрова раскалывают не вручную, а на специальных дровокольных станках, поэтому затраты на производство низкие, а экономию мы передаём Вам.</p>
+<p>Мы используем здоровый, экологически чистый карельский лес. Лес сгружается не в уличную грязь, где затем гниет, а в специально оборудованные чистые ангары.</p>
+<p>Наши дрова хранятся и сушатся не в куче под дождем и снегом, а аккуратно сложенные под навесом.</p>
+<p><strong><span id="punktir_sm"><a href="http://alldrova.ru/catalog.html" title="Продукция Alldrova.ru">Стоимость</a></span></strong> за 1 куб.м.(насыпной) <em><strong>от 1200 руб</strong></em>.</p>
+<p><strong><span id="punktir_sm"><a href="http://alldrova.ru/dostavka.html" title="Доставка дров">Доставка</a></span></strong> осуществляется собственным грузовым транспортом по Санкт-Петербургу и Ленинградской области в любое для Вас удобное время. Ваши заказы выполняются оперативно, а наши водители пунктуальны.</p><p><a href="#top" style="text-decoration: underline;">[наверх]</a></p></div>
+        </td>
+    </tr>    
+    <tr>
+        <td bgcolor="#a7d38d"><img src="http://alldrova.ru/images/spacer.gif" width="1" height="3" vspace="0" hspace="0" style="display:block"/></td>
+                <td width="3" align="center" bgcolor="#C2C17A"><img src="http://alldrova.ru/images/spacer.gif" width="2" height="1" vspace="0" hspace="0" style="display:block"/></td>        
+        <td bgcolor="#ddaf66"><img src="http://alldrova.ru/images/spacer.gif" width="1" height="3" vspace="0" hspace="0" style="display:block"/></td>
+    </tr>
+</table>
+</td><td bgcolor="#ddaf66"><img src="http://alldrova.ru/images/spacer.gif" width="7" height="1" vspace="0" hspace="0" style="display:block"/></td></tr></table>
+<!--#include virtual="/bottom-in.html" -->
+</div></div>
+<!--Навигация слева-->
+<div id="navigation">
+<!--#include virtual="/left-menu.html" -->
+<br />
+<!--#include virtual="/left-contacts.html" -->
+<br />
+<!--#include virtual="/left-like.html" -->
+<br />
+<!--#include virtual="/left-articles.html" -->
+</div>
+<!--Конец навигации слева-->
+</td></tr></table>
+<!--Пол-->
+<!--#include virtual="/counters.html" -->
+<!--#include virtual="/bottom.html" -->
+</body></html>

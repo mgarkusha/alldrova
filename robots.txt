@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: http://alldrova.ru/sitemap.xml
+Host: alldrova.ru
