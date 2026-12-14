@@ -1,10 +1,10 @@
-html,body {margin:0 auto;padding:0;width:1100px;margin-top: 3px; background:url(http://alldrova.ru/images/bg3.jpg) repeat;}
+html,body {margin:0 auto;padding:0;width:1100px;margin-top: 3px; background:url(https://alldrova.ru/images/bg3.jpg) repeat;}
 body{font: 80% arial,sans-serif; color: #383838;}
 img{border: none;}
 h1{line-height:1.5;margin:0 0px 0px; text-indent: 15px; font-size: 23.5px; font-weight: normal; color: #913522;}
-ul#catalog {margin: 5px; list-style-image:url(http://alldrova.ru/images/ul-dot.gif); list-style-position: inside; padding: 2px;}
+ul#catalog {margin: 5px; list-style-image:url(https://alldrova.ru/images/ul-dot.gif); list-style-position: inside; padding: 2px;}
 hr{color: #999; border: 0px none; border-top: dashed 1px #999; height: 1px; width: 95%;}
-div#header {height:180px;line-height:180px;margin:0;padding-left:0px;background: #EEE;color: #79B30B;background:url(http://alldrova.ru/images/upper2.jpg) no-repeat right;}
+div#header {height:180px;line-height:180px;margin:0;padding-left:0px;background: #EEE;color: #79B30B;background:url(https://alldrova.ru/images/upper2.jpg) no-repeat right;}
 div#header a{text-decoration: none;}
 div#header h1{height:37px; width:1100px; line-height:37px;margin:0;padding-left:0px;background: #ffe7ce; text-align: center;}
 div#fon {height:37px; width:1100px; line-height:37px;margin:0;padding-left:0px;background: #ffe7ce; text-align: center;}
@@ -17,7 +17,7 @@ div#first-page h2 {line-height:1.5;margin:0 0px 0px; text-indent: 15px; font-siz
 div#first-page h3 {line-height:1.5;margin:3px 3px 3px; text-align: justify; font-size: 14px; color: #414004;}
 div#first-page p {line-height:1.5;margin:4px 4px 4px; font-family: Comic Sans MS; font-size: 14px; color: #383838; font-weight: normal;}
 div#first-page h5 {margin:2px 2px 2px; font-weight: normal;}
-table#new_year {border-width: 1px; border-spacing: 1px; border-style: dashed; border-color: red; border-collapse: separate; background-color: white; background:url(http://alldrova.ru/images/2012_ny.jpg) center repeat-y;}
+table#new_year {border-width: 1px; border-spacing: 1px; border-style: dashed; border-color: red; border-collapse: separate; background-color: white; background:url(https://alldrova.ru/images/2012_ny.jpg) center repeat-y;}
 div#content_first_page {background: #ffe7ce;height: auto; padding-top:1px;border: 2px solid transparent; 
 font-family:"Palatino Linotype",Serif;}
 div#content_first_page p {line-height:1.5;margin:0 10px 7px; text-indent: 15px; text-align: justify; font-size: 15px;}
@@ -30,7 +30,7 @@ div#content_sm a{text-decoration: none; color: #383838; font-size: 11px;}
 div#content {background: #ffe7ce;height: auto; padding-top:1px;border: 2px solid transparent;}
 div#content a{text-decoration: none; color: #383838;}
 div#content p{line-height:1.5;margin:0 10px 7px; text-indent: 15px; text-align: justify;}
-div#content h1{line-height:1.5;margin:5px 8px 10px;background:url(http://alldrova.ru/images/text_decor.jpg) no-repeat left; text-align: center;}
+div#content h1{line-height:1.5;margin:5px 8px 10px;background:url(https://alldrova.ru/images/text_decor.jpg) no-repeat left; text-align: center;}
 div#content h3{line-height:1.5;margin:2px 15px 2px; text-align: center; color: #c14729;}
 div#content h4{line-height:1.5;margin:2px 15px 2px; text-align: left; color: #c14729;}
 div#content h5{line-height:1.5;margin:5px 15px 15px; text-align: center; font-size: large;}
@@ -39,25 +39,25 @@ div#content td img{display: block;}
 div#navigation {float:left;width:200px;}
 div#navigation a{color:#ffffff;display:block;padding:5px 20px;background:#7f4d39;text-decoration: none;border-bottom: 1px solid; font-size: 14px;}
 div#navigation a:hover{background:#c08872;padding:5px 20px;position:relative;text-decoration: none;}
-div#navigation_sub_r a{color:#ffffff;display:block;padding:5px 28px;background:url(http://alldrova.ru/images/ru-menu.jpg) no-repeat center;text-decoration: none;border-bottom: 1px solid; font-size: 11px;}
-div#navigation_sub_r a:hover{padding:5px 28px;background:url(http://alldrova.ru/images/ru-menu-h.jpg) no-repeat center;position:relative;text-decoration: none; font-size: 11px;}
+div#navigation_sub_r a{color:#ffffff;display:block;padding:5px 28px;background:url(https://alldrova.ru/images/ru-menu.jpg) no-repeat center;text-decoration: none;border-bottom: 1px solid; font-size: 11px;}
+div#navigation_sub_r a:hover{padding:5px 28px;background:url(https://alldrova.ru/images/ru-menu-h.jpg) no-repeat center;position:relative;text-decoration: none; font-size: 11px;}
 div#navigation_sub_r {text-transform: uppercase;}
-div#navigation_sub_novinka_r a{color:#ffffff;display:block;padding:5px 28px;background:url(http://alldrova.ru/images/ru-menu-novinka.jpg) no-repeat center;text-decoration: none;border-bottom: 1px solid; font-size: 12px;}
-div#navigation_sub_novinka_r a:hover{padding:5px 28px;background:url(http://alldrova.ru/images/ru-menu-novinka-h.jpg) no-repeat center;position:relative;text-decoration: none; font-size: 12px;} 
-div#navigation_sub_r_c a{color:#ffffff;display:block;padding:5px 28px;background:url(http://alldrova.ru/images/ru-menu-c.jpg) no-repeat center;text-decoration: none;border-bottom: 1px solid; font-size: 15px;}
-div#navigation_sub_r_c a:hover{padding:5px 28px;background:url(http://alldrova.ru/images/ru-menu-c.jpg) no-repeat center;position:relative;text-decoration: none; font-size: 15px;} 
-div#navigation_sub_e a{color:#ffffff;display:block;padding:5px 28px;background:url(http://alldrova.ru/images/eur-menu.jpg) no-repeat center;text-decoration: none;border-bottom: 1px solid; font-size: 11px;}
-div#navigation_sub_e a:hover{padding:5px 28px;background:url(http://alldrova.ru/images/eur-menu-h.jpg) no-repeat center;position:relative;text-decoration: none; font-size: 11px;}
+div#navigation_sub_novinka_r a{color:#ffffff;display:block;padding:5px 28px;background:url(https://alldrova.ru/images/ru-menu-novinka.jpg) no-repeat center;text-decoration: none;border-bottom: 1px solid; font-size: 12px;}
+div#navigation_sub_novinka_r a:hover{padding:5px 28px;background:url(https://alldrova.ru/images/ru-menu-novinka-h.jpg) no-repeat center;position:relative;text-decoration: none; font-size: 12px;} 
+div#navigation_sub_r_c a{color:#ffffff;display:block;padding:5px 28px;background:url(https://alldrova.ru/images/ru-menu-c.jpg) no-repeat center;text-decoration: none;border-bottom: 1px solid; font-size: 15px;}
+div#navigation_sub_r_c a:hover{padding:5px 28px;background:url(https://alldrova.ru/images/ru-menu-c.jpg) no-repeat center;position:relative;text-decoration: none; font-size: 15px;} 
+div#navigation_sub_e a{color:#ffffff;display:block;padding:5px 28px;background:url(https://alldrova.ru/images/eur-menu.jpg) no-repeat center;text-decoration: none;border-bottom: 1px solid; font-size: 11px;}
+div#navigation_sub_e a:hover{padding:5px 28px;background:url(https://alldrova.ru/images/eur-menu-h.jpg) no-repeat center;position:relative;text-decoration: none; font-size: 11px;}
 div#navigation_sub_e {text-transform: uppercase;}
-div#navigation_sub_e_c a{color:#ffffff;display:block;padding:5px 28px;background:url(http://alldrova.ru/images/eur-menu-c.jpg) no-repeat center;text-decoration: none;border-bottom: 1px solid; font-size: 15px;}
-div#navigation_sub_e_c a:hover{padding:5px 28px;background:url(http://alldrova.ru/images/eur-menu-c.jpg) no-repeat center;position:relative;text-decoration: none; font-size: 15px;} 
+div#navigation_sub_e_c a{color:#ffffff;display:block;padding:5px 28px;background:url(https://alldrova.ru/images/eur-menu-c.jpg) no-repeat center;text-decoration: none;border-bottom: 1px solid; font-size: 15px;}
+div#navigation_sub_e_c a:hover{padding:5px 28px;background:url(https://alldrova.ru/images/eur-menu-c.jpg) no-repeat center;position:relative;text-decoration: none; font-size: 15px;} 
 div#navigation_current a{color:#ffffff;display:block;padding:5px 20px;background:#c08872;text-decoration: none;border-bottom: 1px solid; font-size: 14.5px;}
 div#navigation_current a:hover{background:#c08872;padding:5px 20px;position:relative;text-decoration: none;}
 div#navigation_prod {background:#ffffff;width:200px; border: 0px solid #ffe7ce;}
 div#navigation_prod a{color:#422910;display:block;padding: 1px;background:#fff0e1;text-decoration: none; border:none; font-size: 12px;}
 div#navigation_prod a:hover{background:#fcdec1;padding: 1px;position:relative; border:none; text-decoration: none; font-size: 12px;}
 div#navigation_right {float:right;width:200px;}
-div#extra{padding-right: 10px; text-decoration: none;border-top: 2px solid transparent; background:url(http://alldrova.ru/images/footer_pic.jpg) no-repeat center; height: 50px; text-align: right;}
+div#extra{padding-right: 10px; text-decoration: none;border-top: 2px solid transparent; background:url(https://alldrova.ru/images/footer_pic.jpg) no-repeat center; height: 50px; text-align: right;}
 div#footer{background: #7f4d39;color: #FFF;}
 div#footer p{margin:0;padding:3px 0px;text-align: center;}
 div#footer a{color:#ffffff;text-decoration: underline}
@@ -72,7 +72,7 @@ span#cat_1 {line-height:1.5;margin:2px 15px 2px; text-align: left; color: #c1472
 span#cat_2 {line-height:1.5;margin:2px 15px 2px; text-align: left; color: #c14729; font-size: 18px;}
 /*Меню каталога*/
 A.cat-pel-big {
- background: url('http://alldrova.ru/images/catalog/cat-pellets-big-beg.jpg');
+ background: url('https://alldrova.ru/images/catalog/cat-pellets-big-beg.jpg');
  display: block; 
  width: 200px;
  height: 75px;
@@ -83,7 +83,7 @@ A.cat-pel-big:hover {
   -75px;
 }
 A.cat-pel-pak {
- background: url('http://alldrova.ru/images/catalog/cat-pellets-paket.jpg');
+ background: url('https://alldrova.ru/images/catalog/cat-pellets-paket.jpg');
  display: block; 
  width: 200px;
  height: 75px;
@@ -94,7 +94,7 @@ A.cat-pel-pak:hover {
   -75px;
 }
 A.cat-brik-c {
- background: url('http://alldrova.ru/images/catalog/cat-brikets-cilindr.jpg');
+ background: url('https://alldrova.ru/images/catalog/cat-brikets-cilindr.jpg');
  display: block; 
  width: 200px;
  height: 75px;
@@ -105,7 +105,7 @@ A.cat-brik-c:hover {
   -75px;
 }
 A.cat-brik-p {
- background: url('http://alldrova.ru/images/catalog/cat-brikets-pini-key.jpg');
+ background: url('https://alldrova.ru/images/catalog/cat-brikets-pini-key.jpg');
  display: block; 
  width: 200px;
  height: 75px;
@@ -116,7 +116,7 @@ A.cat-brik-p:hover {
   -75px;
 }
 A.cat-brik-r {
- background: url('http://alldrova.ru/images/catalog/cat-brikets-ruf.jpg');
+ background: url('https://alldrova.ru/images/catalog/cat-brikets-ruf.jpg');
  display: block; 
  width: 200px;
  height: 75px;
@@ -127,7 +127,7 @@ A.cat-brik-r:hover {
   -75px;
 }
 A.cat-drova-budget {
- background: url('http://alldrova.ru/images/catalog/cat-drova-budget.jpg');
+ background: url('https://alldrova.ru/images/catalog/cat-drova-budget.jpg');
  display: block; 
  width: 200px;
  height: 75px;
@@ -138,7 +138,7 @@ A.cat-drova-budget:hover {
   -75px;
 }
 A.cat-drova-bereza {
- background: url('http://alldrova.ru/images/catalog/cat-drova-bereza.jpg');
+ background: url('https://alldrova.ru/images/catalog/cat-drova-bereza.jpg');
  display: block; 
  width: 200px;
  height: 75px;
@@ -149,7 +149,7 @@ A.cat-drova-bereza:hover {
   -75px;
 }
 A.cat-drova-osina {
- background: url('http://alldrova.ru/images/catalog/cat-drova-osina.jpg');
+ background: url('https://alldrova.ru/images/catalog/cat-drova-osina.jpg');
  display: block; 
  width: 200px;
  height: 75px;
@@ -160,7 +160,7 @@ A.cat-drova-osina:hover {
   -75px;
 }
 A.cat-drova-olha {
- background: url('http://alldrova.ru/images/catalog/cat-drova-olha.jpg');
+ background: url('https://alldrova.ru/images/catalog/cat-drova-olha.jpg');
  display: block; 
  width: 200px;
  height: 75px;
@@ -171,7 +171,7 @@ A.cat-drova-olha:hover {
   -75px;
 }
 A.cat-drova-el {
- background: url('http://alldrova.ru/images/catalog/cat-drova-el.jpg');
+ background: url('https://alldrova.ru/images/catalog/cat-drova-el.jpg');
  display: block; 
  width: 200px;
  height: 75px;
@@ -182,7 +182,7 @@ A.cat-drova-el:hover {
   -75px;
 }
 A.cat-drova-setka {
- background: url('http://alldrova.ru/images/catalog/cat-drova-setka.jpg');
+ background: url('https://alldrova.ru/images/catalog/cat-drova-setka.jpg');
  display: block; 
  width: 200px;
  height: 75px;
