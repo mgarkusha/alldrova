@@ -1,11 +1,13 @@
 AddType text/html .html
 AddOutputFilter INCLUDES .html
+
 # 301-редирект: http -> https и www -> без www (каноничный https://alldrova.ru)
 <IfModule mod_rewrite.c>
 RewriteEngine On
 RewriteCond %{HTTP:X-Forwarded-Proto} !https
 RewriteCond %{HTTPS} off
-RewriteRule ^(.*)$ https://alldrova.ru/ [R=301,L]
+RewriteRule ^(.*)$ https://alldrova.ru [R=301,L]
+
 RewriteCond %{HTTP_HOST} ^www\.alldrova\.ru$ [NC]
-RewriteRule ^(.*)$ https://alldrova.ru/ [R=301,L]
+RewriteRule ^(.*)$ https://alldrova.ru [R=301,L]
 </IfModule>
