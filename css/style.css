@@ -54,6 +54,10 @@ div#navigation_sub_e_c a:hover{padding:5px 28px;background:url(https://alldrova.
 div#navigation_current a{color:#ffffff;display:block;padding:5px 20px;background:#c08872;text-decoration: none;border-bottom: 1px solid; font-size: 14.5px;}
 div#navigation_current a:hover{background:#c08872;padding:5px 20px;position:relative;text-decoration: none;}
 div#navigation_prod {background:#ffffff;width:200px; border: 0px solid #ffe7ce;}
+div#navigation_prod table.price {border-collapse: collapse; border-spacing: 0; background: #7f4d39;}
+div#navigation_prod table.price td {border-top: 1px solid #e5d5c0; border-bottom: none; padding: 1px;}
+div#navigation_prod table.price td.setka-price {font-size: 11px;}
+div#navigation_prod table.price td.price-head {border-top: none; border-bottom: 1px solid #c14729;}
 div#navigation_prod a{color:#422910;display:block;padding: 1px;background:#fff0e1;text-decoration: none; border:none; font-size: 12px;}
 div#navigation_prod a:hover{background:#fcdec1;padding: 1px;position:relative; border:none; text-decoration: none; font-size: 12px;}
 div#navigation_right {float:right;width:200px;}
