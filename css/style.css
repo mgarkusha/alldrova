@@ -110,15 +110,90 @@ nav[aria-label="Главное меню"] ul ul li:nth-child(2) ul li a {
 nav[aria-label="Главное меню"] ul ul li:nth-child(2) ul li a:hover {
   border-left-color: #98b87a;
 }
->>>>>> REPLACE
-div#navigation_prod {background:#ffffff;width:200px; border: 0px solid #ffe7ce;}
-div#navigation_prod table.price {border-collapse: collapse; border-spacing: 0; background: #ffffff;}
-div#navigation_prod table.price td {border-top: none; border-bottom: 1px solid #e6d5b8; padding: 4px 3px; vertical-align: middle; height: 100%; line-height: 1.2; background: #ffffff;}
-div#navigation_prod table.price td.setka-price {font-size: 11px; vertical-align: middle; height: 100%; line-height: 1.2; background: #ffffff;}
-div#navigation_prod table.price td.price-head {border-top: none; border-bottom: 2px solid #c14729; background: #ffe7ce;}
-div#navigation_prod table.price tr.price-head td {background: #ffe7ce; text-align: center; color: #913522; font-size: 14px; font-weight: bold; padding: 4px 3px;}
-div#navigation_prod a{color:#422910;display:block;padding: 1px;background:transparent;text-decoration: none; border:none; font-size: 12px; vertical-align: middle;}
-div#navigation_prod a:hover{background:#fcdec1;padding: 1px;position:relative; border:none; text-decoration: none; font-size: 12px;}
+
+/* Правый прайс-блок — современная семантическая разметка */
+aside[aria-label="Прайс-лист на топливо"] {
+  width: 200px;
+  box-sizing: border-box;
+  max-width: 100%;
+  background: #ffffff;
+}
+
+aside[aria-label="Прайс-лист на топливо"] .price-group-title {
+  display: block;
+  padding: 6px 8px;
+  background: #ffe7ce;
+  color: #913522;
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 1.3;
+  border-bottom: 1px solid #e5d5c0;
+  text-align: left;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+aside[aria-label="Прайс-лист на топливо"] .price-row {
+  background: #ffffff;
+  border-bottom: 1px solid #ebdcc4;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+aside[aria-label="Прайс-лист на топливо"] .price-row a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 5px 6px;
+  text-decoration: none;
+  color: #383838;
+  font-size: 13px;
+  line-height: 1.25;
+  box-sizing: border-box;
+  max-width: 100%;
+  transition: background 0.2s ease;
+}
+
+aside[aria-label="Прайс-лист на топливо"] .price-row a:hover,
+aside[aria-label="Прайс-лист на топливо"] .price-row a:focus {
+  background: #fdf6ec;
+}
+
+aside[aria-label="Прайс-лист на топливо"] .price-row .name {
+  flex: 1 1 auto;
+  text-align: left;
+  color: #383838;
+  box-sizing: border-box;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: normal;
+}
+
+aside[aria-label="Прайс-лист на топливо"] .price-row .price {
+  flex: 0 0 auto;
+  text-align: right;
+  color: #a52a2a;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+aside[aria-label="Прайс-лист на топливо"] .price-row .unit {
+  flex: 0 0 auto;
+  text-align: right;
+  color: green;
+  font-size: 12px;
+  white-space: normal;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+/* Сетка — компактный шрифт для объёмов */
+aside[aria-label="Прайс-лист на топливо"] .price-row .unit.setka {
+  font-size: 11px;
+}
+
 div#navigation_right {float:right;width:200px;}
 div#extra{padding-right: 10px; text-decoration: none;border-top: 2px solid transparent; background:url(https://alldrova.ru/images/footer_pic.jpg) no-repeat center; height: 50px; text-align: right;}
 div#footer{background: #7f4d39;color: #FFF;display:flex;align-items:center;justify-content:space-between;padding:3px 10px;box-sizing:border-box;}
@@ -143,6 +218,7 @@ A.cat-pel-big {
  width: 200px;
  height: 75px;
 }
+
 A.cat-pel-big:hover {
  background-position:
   0px
@@ -154,6 +230,7 @@ A.cat-pel-pak {
  width: 200px;
  height: 75px;
 }
+
 A.cat-pel-pak:hover {
  background-position:
   0px
@@ -165,6 +242,7 @@ A.cat-brik-c {
  width: 200px;
  height: 75px;
 }
+
 A.cat-brik-c:hover {
  background-position:
   0px
@@ -176,6 +254,7 @@ A.cat-brik-p {
  width: 200px;
  height: 75px;
 }
+
 A.cat-brik-p:hover {
  background-position:
   0px
@@ -187,6 +266,7 @@ A.cat-brik-r {
  width: 200px;
  height: 75px;
 }
+
 A.cat-brik-r:hover {
  background-position:
   0px
@@ -198,6 +278,7 @@ A.cat-drova-budget {
  width: 200px;
  height: 75px;
 }
+
 A.cat-drova-budget:hover {
  background-position:
   0px
@@ -209,6 +290,7 @@ A.cat-drova-bereza {
  width: 200px;
  height: 75px;
 }
+
 A.cat-drova-bereza:hover {
  background-position:
   0px
@@ -220,6 +302,7 @@ A.cat-drova-osina {
  width: 200px;
  height: 75px;
 }
+
 A.cat-drova-osina:hover {
  background-position:
   0px
@@ -231,6 +314,7 @@ A.cat-drova-olha {
  width: 200px;
  height: 75px;
 }
+
 A.cat-drova-olha:hover {
  background-position:
   0px
@@ -242,6 +326,7 @@ A.cat-drova-el {
  width: 200px;
  height: 75px;
 }
+
 A.cat-drova-el:hover {
  background-position:
   0px
@@ -253,6 +338,7 @@ A.cat-drova-setka {
  width: 200px;
  height: 75px;
 }
+
 A.cat-drova-setka:hover {
  background-position:
   0px
