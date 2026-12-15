@@ -10,6 +10,12 @@ div#header h1{height:37px; width:1100px; line-height:37px;margin:0;padding-left:
 div#fon {height:37px; width:1100px; line-height:37px;margin:0;padding-left:0px;background: #ffe7ce; text-align: center;}
 div#fon h2 {line-height:1.5;margin:0 0px 0px; text-indent: 15px; font-size: 23.5px; font-weight: normal; color: #913522;}
 div#wrapper {float:right;width:700px}
+
+/* Убираем лишние горизонтальные полосы в верхнем блоке главной */
+div#content_first_page table,
+div#content_first_page tr,
+div#content_first_page td {border: none; background: transparent;}
+div#content_first_page > table {display: none;}
 div#obyava {text-align: center;}
 div#first-page {background: #ffe7ce;height: auto; padding-top:0px;border: 2px solid transparent;}
 div#first-page strong {font-size: 18px; font-weight: inherit;}
@@ -18,11 +24,15 @@ div#first-page h3 {line-height:1.5;margin:3px 3px 3px; text-align: justify; font
 div#first-page p {line-height:1.5;margin:4px 4px 4px; font-family: Comic Sans MS; font-size: 14px; color: #383838; font-weight: normal;}
 div#first-page h5 {margin:2px 2px 2px; font-weight: normal;}
 table#new_year {border-width: 1px; border-spacing: 1px; border-style: dashed; border-color: red; border-collapse: separate; background-color: white; background:url(https://alldrova.ru/images/2012_ny.jpg) center repeat-y;}
-div#content_first_page {background: #ffe7ce;height: auto; padding-top:1px;border: 2px solid transparent; 
-font-family:"Palatino Linotype",Serif;}
-div#content_first_page p {line-height:1.5;margin:0 10px 7px; text-indent: 15px; text-align: justify; font-size: 15px;}
-div#content_first_page h1 {line-height:1.5;margin:5px 15px 15px; text-align: center; font-size: large;}
-div#content_first_page h5 {line-height:1.5;margin:5px 15px 15px; text-align: center; font-size: large;}
+div#content_first_page {background-color: #ffffff;height: auto; padding:20px 24px;border: 1px solid #ebdcc4;
+font-family:Arial,Tahoma,sans-serif;}
+div#content_first_page p {line-height:1.55;margin:0 0 10px; text-indent: 0; text-align: left; font-size: 14px; color: #2e241d;}
+div#content_first_page h1 {line-height:1.3;margin:0 0 12px; padding-left:0; text-indent:0; text-align: left; font-size: 20px; font-weight: bold; color: #8b2500;}
+div#content_first_page h2 {line-height:1.4;margin:18px 0 8px; font-size: 17px; font-weight: bold; color: #6e260e;}
+div#content_first_page ul {margin:0 0 12px; padding-left: 18px;}
+div#content_first_page li {line-height:1.55;margin:0 0 6px; font-size: 14px; color: #2e241d;}
+div#content_first_page a {color: #8b2500; font-weight: 600; text-decoration: underline; text-decoration-color: #d49b87; text-underline-offset: 3px; transition: color .2s ease;}
+div#content_first_page a:hover {color: #b83200;}
 div#content_sm {background: #FFFFFF;height: auto; padding-top:1px;border: 2px solid transparent;}
 div#content_sm p{line-height:1.5;margin:0 10px 7px; text-indent: 5px; text-align: justify; font-size: 11px;}
 div#content_sm strong{line-height:1.5;margin:0 10px 7px; text-indent: 5px; text-align: justify; font-size: 11px; font-weight: bold;}
