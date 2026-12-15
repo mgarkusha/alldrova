@@ -17,6 +17,128 @@ div#content_first_page tr,
 div#content_first_page td {border: none; background: transparent;}
 div#content_first_page > table {display: none;}
 div#obyava {text-align: center;}
+/* Сравнение «Евродрова» vs «Дрова» — единая плотная симметричная таблица */
+.compare-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  border: 1px solid #dcd2be;
+  background: #ffffff;
+  align-items: stretch;
+  margin-bottom: 10px;
+}
+.compare-grid .compare-col {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+}
+.compare-col.compare-eur {
+  border-right: 1px solid #d8ceb8;
+}
+.compare-grid .compare-col h2 {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.25;
+  color: #ffffff;
+  text-align: center;
+  text-transform: uppercase;
+  padding: 10px 12px;
+}
+.compare-col.compare-eur h2 {
+  background: #7ca854;
+}
+.compare-col.compare-drova h2 {
+  background: #c99649;
+}
+.compare-grid .compare-col h2 a {
+  color: #ffffff;
+  text-decoration: none;
+}
+.compare-grid .compare-col h2 a:hover {
+  text-decoration: underline;
+}
+.compare-grid .compare-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: compare-item;
+  flex: 1 1 auto;
+}
+.compare-grid .compare-list li {
+  position: relative;
+  padding: 7px 12px 7px 38px;
+  font-family: Arial, Tahoma, sans-serif;
+  font-size: 13.5px;
+  line-height: 1.4;
+  color: #2e241d;
+  text-align: left;
+}
+.compare-col.compare-eur .compare-list li {
+  background: #eef7e6;
+}
+.compare-col.compare-eur .compare-list li:nth-child(even) {
+  background: #f8fcf5;
+}
+.compare-col.compare-eur .compare-list li::before {
+  content: "";
+  position: absolute;
+  left: 12px;
+  top: 9px;
+  width: 16px;
+  height: 16px;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%237ca854' d='M1 8h12l-5 5 1.4-1.4L15.4 9H1z'/%3E%3C/svg%3E");
+  background-size: 16px 16px;
+  background-repeat: no-repeat;
+  font-weight: bold;
+}
+.compare-col.compare-drova .compare-list li {
+  background: #fbf0de;
+  text-align: right;
+  padding: 7px 38px 7px 12px;
+}
+.compare-col.compare-drova .compare-list li:nth-child(even) {
+  background: #fdf8f0;
+}
+.compare-col.compare-drova .compare-list li::after {
+  content: "";
+  position: absolute;
+  right: 12px;
+  top: 9px;
+  width: 16px;
+  height: 16px;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23c99649' d='M15 8H3l5 5-1.4-1.4L.6 9H15z'/%3E%3C/svg%3E");
+  background-size: 16px 16px;
+  background-repeat: no-repeat;
+  font-weight: bold;
+}
+.compare-grid .compare-more {
+  margin: 0;
+  text-align: center;
+  padding: 10px 12px;
+}
+.compare-grid .compare-more a {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 6px 12px;
+  font-family: Arial, Tahoma, sans-serif;
+  font-size: 13px;
+  line-height: 1.3;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 3px;
+}
+.compare-col.compare-eur .compare-more a {
+  background: #7ca854;
+}
+.compare-col.compare-drova .compare-more a {
+  background: #c99649;
+}
+.compare-grid .compare-more a:hover {
+  opacity: 0.9;
+  text-decoration: underline;
+}
+
 div#first-page {background: #ffe7ce;height: auto; padding-top:0px;border: 2px solid transparent;}
 div#first-page strong {font-size: 18px; font-weight: inherit;}
 div#first-page h2 {line-height:1.5;margin:0 0px 0px; text-indent: 15px; font-size: 27px; font-weight: bold; color: white; text-transform: uppercase;}
@@ -24,7 +146,7 @@ div#first-page h3 {line-height:1.5;margin:3px 3px 3px; text-align: justify; font
 div#first-page p {line-height:1.5;margin:4px 4px 4px; font-family: Comic Sans MS; font-size: 14px; color: #383838; font-weight: normal;}
 div#first-page h5 {margin:2px 2px 2px; font-weight: normal;}
 table#new_year {border-width: 1px; border-spacing: 1px; border-style: dashed; border-color: red; border-collapse: separate; background-color: white; background:url(https://alldrova.ru/images/2012_ny.jpg) center repeat-y;}
-div#content_first_page {background-color: #ffffff;height: auto; padding:20px 24px;border: 1px solid #ebdcc4;
+div#content_first_page {background-color: #ffffff;height: auto; padding:14px 24px 20px;border: 1px solid #ebdcc4;
 font-family:Arial,Tahoma,sans-serif;}
 div#content_first_page p {line-height:1.55;margin:0 0 10px; text-indent: 0; text-align: left; font-size: 14px; color: #2e241d;}
 div#content_first_page h1 {line-height:1.3;margin:0 0 12px; padding-left:0; text-indent:0; text-align: left; font-size: 20px; font-weight: bold; color: #8b2500;}
@@ -127,6 +249,39 @@ aside[aria-label="Прайс-лист на топливо"] {
   box-sizing: border-box;
   max-width: 100%;
   background: #ffffff;
+  margin-top: 0;
+  padding: 0;
+  border: none;
+}
+aside[aria-label="Прайс-лист на топливо"] .price-main-title {
+  display: block;
+  margin-left: 0;
+  text-indent: 0;
+  padding: 6px 0 6px 8px;
+  background: #7f4d39;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 14px;
+  line-height: 1.3;
+  text-align: left;
+  border-bottom: 1px solid #5a3a22;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+aside[aria-label="Прайс-лист на топливо"] .price-main-title {
+  display: block;
+  margin-left: 0;
+  text-indent: 0;
+  padding: 6px 8px 6px 8px;
+  background: #7f4d39;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 14px;
+  line-height: 1.3;
+  text-align: left;
+  border-bottom: 1px solid #5a3a22;
+  box-sizing: border-box;
+  max-width: 100%;
 }
 
 aside[aria-label="Прайс-лист на топливо"] .price-group-title {
