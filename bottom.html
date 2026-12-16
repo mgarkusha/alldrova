@@ -22,3 +22,21 @@
 </script>
 <noscript><div><img src="https://mc.yandex.ru/watch/3979135" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <!-- /Yandex.Metrika counter -->
+<script>
+(function(){
+  var menuToggle = document.querySelector('.mobile-menu-toggle');
+  var navigation = document.getElementById('navigation');
+  if (menuToggle && navigation) {
+    menuToggle.addEventListener('click', function(){
+      var isOpen = navigation.classList.toggle('is-open');
+      menuToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  }
+  if (!document.querySelector('.mobile-call-bar')) {
+    var callBar = document.createElement('div');
+    callBar.className = 'mobile-call-bar';
+    callBar.innerHTML = '<a href="tel:+78129006037">📞 Позвонить: +7 (812) 900-60-37</a>';
+    document.body.appendChild(callBar);
+  }
+})();
+</script>
