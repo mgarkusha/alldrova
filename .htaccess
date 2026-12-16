@@ -12,4 +12,7 @@ RewriteRule ^(.*)$ https://alldrova.ru [R=301,L]
 
 RewriteCond %{HTTP_HOST} ^www\.alldrova\.ru$ [NC]
 RewriteRule ^(.*)$ https://alldrova.ru [R=301,L]
+
+# 301-редиректы: устаревшие страницы котлов -> каталог (до общих правил)
+RewriteRule ^catalog-kotli(-ceni)?\.html$ https://alldrova.ru/catalog.html [R=301,L]
 </IfModule>
