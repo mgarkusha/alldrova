@@ -833,6 +833,111 @@ left: 60px; /*position where enlarged image should offset horizontally */
  color: #333333;
 }
 
+/* Карточка контактов на странице contacts.html */
+.contacts-card {
+ background: #fbf6f2;
+ border: 1px solid #e0d6d1;
+ border-radius: 4px;
+ padding: 16px 20px;
+ margin-bottom: 20px;
+ box-sizing: border-box;
+}
+
+.contacts-row {
+ display: flex;
+ align-items: baseline;
+ gap: 12px;
+ padding: 7px 0;
+ border-bottom: 1px solid #f0e8e4;
+ font-size: 14px;
+ line-height: 1.4;
+}
+
+.contacts-row:last-child {
+ border-bottom: none;
+}
+
+.contacts-label {
+ flex: 0 0 150px;
+ color: #7f4d39;
+ font-weight: 600;
+}
+
+.contacts-value {
+ flex: 1 1 auto;
+ color: #2e241d;
+ text-align: left;
+}
+
+.contacts-value a {
+ color: #7f4d39;
+ font-weight: bold;
+ text-decoration: none;
+}
+
+.contacts-value a:hover {
+ color: #b83200;
+ text-decoration: underline;
+}
+
+/* Сетка баз отгрузки — 2 колонки */
+.bases-grid {
+ display: grid;
+ grid-template-columns: 1fr 1fr;
+ gap: 12px;
+ margin-bottom: 18px;
+ box-sizing: border-box;
+}
+
+.base-card {
+ background: #fbf6f2;
+ border: 1px solid #e0d6d1;
+ border-left: 3px solid #7f4d39;
+ border-radius: 4px;
+ padding: 12px 14px;
+ box-sizing: border-box;
+}
+
+.base-card strong {
+ display: block;
+ color: #7f4d39;
+ font-size: 14px;
+ line-height: 1.3;
+ margin-bottom: 4px;
+}
+
+.base-card div {
+ font-size: 13px;
+ line-height: 1.4;
+ color: #383838;
+}
+
+.contacts-note {
+ margin: 0 0 20px 0;
+ font-size: 14px;
+ line-height: 1.5;
+ color: #2e241d;
+}
+
+.contacts-map {
+ margin-bottom: 10px;
+ box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+ .bases-grid {
+   grid-template-columns: 1fr;
+ }
+
+ .contacts-label {
+   flex: 0 0 120px;
+ }
+
+ .contacts-row {
+   flex-wrap: wrap;
+ }
+}
+
 .catalog-table td.catalog-table__price {
  text-align: right;
  font-weight: bold;
