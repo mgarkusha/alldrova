@@ -1293,7 +1293,8 @@ left: 60px; /*position where enlarged image should offset horizontally */
   .catalog-table,
   .price-table {
     width: 100% !important;
-    table-layout: auto;
+    max-width: 100% !important;
+    table-layout: auto !important;
     border-collapse: collapse;
   }
   .catalog-table th,
@@ -1302,27 +1303,33 @@ left: 60px; /*position where enlarged image should offset horizontally */
   .price-table td {
     box-sizing: border-box;
     vertical-align: middle;
-    padding: 8px 4px !important;
+    white-space: normal !important;
+    word-break: normal;
+    overflow-wrap: break-word;
+    padding: 8px 10px !important;
     font-size: 13px !important;
   }
-  /* 1-я колонка — название/порода/позиция: занимает всё оставшееся место */
+  /* 1-я колонка — название/порода/позиция: сбалансированная ширина */
   .catalog-table th:nth-child(1),
   .catalog-table td:nth-child(1),
   .price-table th:nth-child(1),
   .price-table td:nth-child(1) {
-    width: auto !important;
+    width: 45% !important;
     text-align: left !important;
     padding-left: 6px !important;
   }
-  /* 2-я колонка — единица/фасовка: сжимается по ширине текста */
+  /* 2-я колонка — значение: сбалансированная ширина, перенос текста */
   .catalog-table th:nth-child(2),
   .catalog-table td:nth-child(2),
   .price-table th:nth-child(2),
   .price-table td:nth-child(2) {
-    width: 1% !important;
-    white-space: nowrap !important;
-    text-align: center !important;
+    width: 55% !important;
+    white-space: normal !important;
+    word-break: normal;
+    overflow-wrap: break-word;
+    text-align: left !important;
   }
+>>>>>> REPLACE
   /* 3-я колонка — цена: всегда в одну строку */
   .catalog-table th:nth-child(3),
   .catalog-table td:nth-child(3),
@@ -1643,20 +1650,38 @@ left: 60px; /*position where enlarged image should offset horizontally */
 }
 
 @media (max-width: 600px) {
-  .catalog-table {
-    table-layout: fixed;
+  .catalog-table,
+  .price-table {
     width: 100% !important;
+    max-width: 100% !important;
+    table-layout: auto !important;
+    border-collapse: collapse;
   }
   .catalog-table th,
   .catalog-table td,
-  .catalog-table__price {
+  .price-table th,
+  .price-table td {
     white-space: normal !important;
-    word-break: break-word !important;
-    overflow-wrap: break-word !important;
-    padding: 6px 7px !important;
-    font-size: 12px !important;
-    line-height: 1.35 !important;
+    word-break: normal;
+    overflow-wrap: break-word;
+    padding: 8px 10px !important;
+    font-size: 13px !important;
+    line-height: 1.4 !important;
   }
+  /* 1-я колонка — 45%, 2-я — 55%: сбалансировано для <=600px */
+  .catalog-table th:nth-child(1),
+  .catalog-table td:nth-child(1),
+  .price-table th:nth-child(1),
+  .price-table td:nth-child(1) {
+    width: 45% !important;
+  }
+  .catalog-table th:nth-child(2),
+  .catalog-table td:nth-child(2),
+  .price-table th:nth-child(2),
+  .price-table td:nth-child(2) {
+    width: 55% !important;
+  }
+>>>>>> REPLACE
   .catalog-card {
     flex-direction: column !important;
     align-items: flex-start !important;
