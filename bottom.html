@@ -38,5 +38,37 @@
     callBar.innerHTML = '<a href="tel:+78129006037">📞 Позвонить: +7 (812) 900-60-37</a>';
     document.body.appendChild(callBar);
   }
+
+  /* Аккордеон прайс-листа: работает на всех страницах */
+  var priceTitle = document.querySelector('#navigation_right .price-main-title');
+  var navigationRight = document.getElementById('navigation_right');
+  if (priceTitle && navigationRight) {
+    /* Начальное состояние */
+    if (document.body.classList.contains('page-index')) {
+      /* Главная: открыт по умолчанию */
+      navigationRight.classList.add('is-open');
+      priceTitle.setAttribute('aria-expanded', 'true');
+    } else {
+      /* Внутренние: закрыт по умолчанию */
+      navigationRight.classList.remove('is-open');
+      priceTitle.setAttribute('aria-expanded', 'false');
+    }
+
+    priceTitle.setAttribute('role', 'button');
+    priceTitle.setAttribute('tabindex', '0');
+
+    function togglePrice(){
+      var isOpen = navigationRight.classList.toggle('is-open');
+      priceTitle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    }
+
+    priceTitle.addEventListener('click', togglePrice);
+    priceTitle.addEventListener('keydown', function(e){
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        togglePrice();
+      }
+    });
+  }
 })();
 </script>
