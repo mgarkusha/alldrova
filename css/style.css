@@ -1276,6 +1276,110 @@ left: 60px; /*position where enlarged image should offset horizontally */
   .mobile-call-bar {
     display: none !important;
   }
+  .catalog-howto {
+    display: block;
+  }
+}
+
+@media (max-width: 900px) {
+  /* Сброс ширин colgroup, чтобы 4-я колонка не растягивалась */
+  .price-table col {
+    width: auto !important;
+  }
+  .price-table col:nth-child(4) {
+    width: 22px !important;
+  }
+
+  .catalog-table,
+  .price-table {
+    width: 100% !important;
+    table-layout: auto;
+    border-collapse: collapse;
+  }
+  .catalog-table th,
+  .catalog-table td,
+  .price-table th,
+  .price-table td {
+    box-sizing: border-box;
+    vertical-align: middle;
+    padding: 8px 4px !important;
+    font-size: 13px !important;
+  }
+  /* 1-я колонка — название/порода/позиция: занимает всё оставшееся место */
+  .catalog-table th:nth-child(1),
+  .catalog-table td:nth-child(1),
+  .price-table th:nth-child(1),
+  .price-table td:nth-child(1) {
+    width: auto !important;
+    text-align: left !important;
+    padding-left: 6px !important;
+  }
+  /* 2-я колонка — единица/фасовка: сжимается по ширине текста */
+  .catalog-table th:nth-child(2),
+  .catalog-table td:nth-child(2),
+  .price-table th:nth-child(2),
+  .price-table td:nth-child(2) {
+    width: 1% !important;
+    white-space: nowrap !important;
+    text-align: center !important;
+  }
+  /* 3-я колонка — цена: всегда в одну строку */
+  .catalog-table th:nth-child(3),
+  .catalog-table td:nth-child(3),
+  .price-table th:nth-child(3),
+  .price-table td:nth-child(3) {
+    width: 1% !important;
+    white-space: nowrap !important;
+    text-align: right !important;
+  }
+  /* 4-я колонка — стрелка: минимальная фиксированная ширина, включая th шапки */
+  .catalog-table th:nth-child(4),
+  .catalog-table td:nth-child(4),
+  .price-table th:nth-child(4),
+  .price-table td:nth-child(4) {
+    width: 22px !important;
+    min-width: 22px !important;
+    max-width: 22px !important;
+    padding: 8px 4px 8px 2px !important;
+    text-align: center !important;
+    white-space: nowrap !important;
+  }
+  /* Ссылка-стрелка: удобная зона нажатия, текст скрыт */
+  .catalog-table td:last-child a,
+  .price-table td:last-child a {
+    font-size: 0;
+    text-decoration: none;
+    display: inline-block;
+    width: 22px;
+    height: 22px;
+    line-height: 22px;
+    margin-left: 0;
+    vertical-align: middle;
+    text-align: center;
+  }
+  /* Стрелка крупнее и заметнее */
+  .catalog-table td:last-child a::after,
+  .price-table td:last-child a::after {
+    content: "›";
+    font-size: 20px;
+    line-height: 1;
+    font-weight: bold;
+    color: #7f4d39;
+  }
+  /* Вся строка — удобная зона нажатия на телефоне */
+  .catalog-table tbody tr,
+  .price-table tbody tr {
+    cursor: pointer;
+  }
+  .catalog-howto {
+    display: none;
+  }
+  /* Уменьшаем боковые внешние отступы белого контейнера контента */
+  div#content,
+  div#content_first_page {
+    padding-left: 6px !important;
+    padding-right: 6px !important;
+  }
 }
 
 @media (max-width: 900px) {
