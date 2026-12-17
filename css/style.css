@@ -778,6 +778,18 @@ left: 60px; /*position where enlarged image should offset horizontally */
   overflow: hidden;
 }
 
+@media (max-width: 900px) {
+  .catalog-card__price {
+    padding: 10px 12px;
+  }
+}
+
+@media (max-width: 600px) {
+  .catalog-card__price {
+    padding: 10px 12px;
+  }
+}
+
 .price-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -1239,9 +1251,12 @@ left: 60px; /*position where enlarged image should offset horizontally */
    border-left: none;
    border-top: 1px solid #f0eae6;
    text-align: left;
-   padding-left: 0;
-   padding-top: 10px;
+   padding: 10px 12px;
    margin-top: 4px;
+ }
+
+ .catalog-card__price .price-chip {
+   padding: 8px 12px;
  }
 
  .catalog-table th,
