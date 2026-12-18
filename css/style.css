@@ -810,6 +810,30 @@ left: 60px; /*position where enlarged image should offset horizontally */
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
+@media (min-width: 901px) {
+  .catalog-card:has(.price-grid > :nth-child(3)) {
+    flex-wrap: wrap;
+  }
+  .catalog-card:has(.price-grid > :nth-child(3)) .catalog-card__body {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+  .catalog-card:has(.price-grid > :nth-child(3)) .catalog-card__price {
+    flex: 0 0 100%;
+    width: 100%;
+    max-width: 100%;
+    border-left: none;
+    border-top: 1px solid #e0d6d1;
+    border-radius: 0 0 6px 6px;
+  }
+  .catalog-card:has(.price-grid > :nth-child(3)) .price-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+}
+
 .catalog-card:hover {
   border-color: #b89f93;
   box-shadow: 0 2px 8px rgba(127, 77, 57, 0.12);
@@ -2009,4 +2033,3 @@ left: 60px; /*position where enlarged image should offset horizontally */
   .contacts-value {
     width: 100% !important;
   }
-}
